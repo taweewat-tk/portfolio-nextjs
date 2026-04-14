@@ -60,7 +60,6 @@ npm start
 
 ## Features
 
-- Light/Dark mode toggle
 - Responsive design (mobile, tablet, desktop)
 - Smooth scroll navigation
 - Back to top button
